@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Fashion AI Stylist</string>
+    <string name="title_activity_main">Fashion AI Stylist</string>
+    <string name="package_name">com.fashion.stylist</string>
+    <string name="custom_url_scheme">com.fashion.stylist</string>
+</resources>
